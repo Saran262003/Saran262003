@@ -40,7 +40,7 @@ I turn raw data into reliable answers for business teams, using SQL, Power BI an
 - Recommended realistic delivery estimates for the 5 worst states and a 30–60-day re-engagement offer (~950 extra repeat customers per point of repeat rate).
 
 ### 🧱 E-commerce Reporting Data Model
-`PostgreSQL` `SQL views` `Star schema` `Power BI` · 🔗 [View repository](REPO-LINK-DATAMODEL)
+`PostgreSQL` `SQL views` `Star schema` `Power BI` ·
 
 - Ran data-quality checks (0 orphan keys; 8 orders with no delivery date excluded, 610 uncategorised products labelled, duplicate reviews on 547 orders removed).
 - Built **3 reporting views** at clean grains (order facts, item facts, payments) and modelled them in Power BI as a **star schema** with one shared Date dimension.
