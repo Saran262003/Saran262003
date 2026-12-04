@@ -26,7 +26,7 @@ I turn raw data into reliable answers for business teams, using SQL, Power BI an
 ## 🚀 Featured projects
 
 ### 🚕 RushHour Analytics – NYC Taxi Demand, Revenue & Data Quality
-`PostgreSQL` `SQL` `Power BI` · 🔗 [View repository](REPO-LINK-RUSHHOUR)
+`PostgreSQL` `SQL` `Power BI` · 🔗 [View repository](https://github.com/Saran262003/rushhour-analytics)
 
 - Loaded **9.55M** raw NYC yellow taxi trips (Jan–Mar 2024, official TLC data) and applied **7 validation rules**, routing **351K invalid rows (3.68%)** to a reason-coded reject table instead of deleting them.
 - Found that **airport pickups are 7.5% of trips but 20.6% of revenue** ($52.1M of $253.0M); weekday peaks hold **29% of trips in 21% of the week**, and rush-hour speed falls to **7.9 mph** at Penn Station.
