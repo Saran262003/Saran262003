@@ -33,7 +33,7 @@ I turn raw data into reliable answers for business teams, using SQL, Power BI an
 - Built a Power BI report and a one-page memo recommending weekday-evening shift scheduling and airport fleet coverage.
 
 ### 🛒 E-commerce Orders & Customer Analytics (Olist)
-`PostgreSQL` `CTEs` `Window functions` `Power BI` `DAX` · 🔗 [View repository](REPO-LINK-OLIST)
+`PostgreSQL` `CTEs` `Window functions` `Power BI` `DAX` · 🔗 [View repository](https://github.com/Saran262003/olist-ecommerce-sql-powerbi)
 
 - Answered **5 business questions** on ~98K orders across 8 tables: revenue growth, delivery delay vs reviews, repeat customers and seller concentration.
 - Found that late deliveries (6.7% of orders) score **2.27 vs 4.29 stars**, and only **3.03%** of 94.7K customers ever ordered twice.
